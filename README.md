@@ -12,10 +12,13 @@ WebRTC signaling server menggunakan Socket.io.
    - **Name**: `your-signaling-server` (atau nama lain)
    - **Runtime**: Node
    - **Build Command**: `npm install`
-   - **Start Command**: `node server.js`
-   - **Environment**: Node 18 atau 20
+   - **Start Command**: `npm start` (atau `node server.js`)
+   - **Environment**: Node 18, 20, atau 22
 6. Klik "Create Web Service"
-7. Copy URL (misal: `https://your-signaling-server.onrender.com`)
+7. Tunggu deploy (~2-3 menit)
+8. Copy URL (misal: `https://your-signaling-server.onrender.com`)
+
+**PENTING:** Pastikan Start Command adalah `npm start` atau `node server.js`, bukan `node index.js`!
 
 ## Deploy ke Railway (Gratis dengan credit)
 
